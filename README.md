@@ -8,8 +8,8 @@ This repository is the official implementation of the paper:  **"Crafting Degrad
  
 
 ## 📢 News
-- **[YYYY-MM-DD]** Code and pre-trained checkpoints are released!
-- **[YYYY-MM-DD]** Paper accepted by [Conference/Journal Name].
+- **[2026-08-25]** Code and pre-trained checkpoints are released!
+- **[2026-07-31]** Paper accepted by IEEE TCSVT.
 
 ---
 
