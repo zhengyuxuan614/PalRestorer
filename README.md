@@ -1,4 +1,4 @@
-# PalRestorer
+# PalRestorer:Crafting Degradation-Aware Task Affinity Graph for All-in-One Image Restoration
 
 This repository is the official implementation of the paper:  **"Crafting Degradation-Aware Task Affinity Graph for All-in-One Image Restoration"**  
 *Yuxuan Zheng, Man Liu, Feng Li, Yanyan Wei, Runmin Cong, Yao Zhao and Huihui Bai*  
