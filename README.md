@@ -14,7 +14,7 @@ This repository is the official implementation of the paper:  **"Crafting Degrad
 ---
 
 ## 🔍 Overview
-> **Abstract:** Brief summary of your paper's background, key methodology, and main contributions.
+> **Abstract:** All-in-one image restoration (AiOIR) has shown great potential in addressing diverse degradations within a unified framework. However, degradation types often vary in semantic compatibility, where some share similar restoration patterns, others stem from fundamentally distinct physical processes, posing inconsistent optimization dynamics, which are frequently overlooked in existing methods. The intrinsic discrepancies between different tasks can result in suboptimal synergy or even interference, ultimately limiting performance on individual degradations. In this work, we propose PalRestorer, which explicitly explores task affinities to harmonize task-shared knowledge and reconcile optimization inconsistencies for AiOIR. Our approach first learns the statistical dependencies between low-quality observations and different degradation knowledge, deriving accurate and deterministic task-specific prompts. It then quantifies inter-task relationships and constructs a degradation-aware affinity graph. This allows aggregating semantically compatible shared knowledge from related tasks while eliminating negative transfer between dissimilar ones, yielding task-sharing pal prompts. Finally, we devise a dynamic modulation module that integrates optimally relevant task knowledge with such pal prompts, establishing a pal-task-informed restoration process. Experiments on diverse specific and composite degradations validate the superiority of our method.
 
 <p align="center">
   <img src="assets/framework.png" width="95%" alt="Network Framework">
