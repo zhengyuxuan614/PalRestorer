@@ -24,7 +24,23 @@ This repository is the official implementation of the paper:  **"Crafting Degrad
 
 ## 🛠️ Environment Setup
 
-1. **Clone the repository:**
+1. **Install PyTorch and Dependencies**
+The project is built with PyTorch 3.8, PyTorch 1.8.1. CUDA 10.2, cuDNN 7.6.5 For installing, follow these instructions:
+
    ```bash
-   git clone [https://github.com/your-username/repo-name.git](https://github.com/your-username/repo-name.git)
-   cd repo-name
+   conda install pytorch=1.8.1 torchvision=0.9.1 -c pytorch
+   pip install tensorboard einops scikit-image pytorch_msssim opencv-python
+
+---
+
+## 📥 Pretrained Models
+
+Download pre-trained models from the links below
+
+| Task | Download Link |
+| :--- | :---: |
+| 5-Degradation | [Google Drive]https://drive.google.com/file/d/1lKDeRKZ6wER6shrol8Oi0tSVf3DDYaqx/view?usp=sharing |
+| 10-Degradation | [Google Drive]https://drive.google.com/file/d/1qqeMo6Fdp5VoEOqdm--xLS38-0MTCjSU/view?usp=sharing |
+| Composite Degradation | [Google Drive]https://drive.google.com/file/d/1V8lVaJVIeXPKDJasO8Z1nV2Mg0i_EppS/view?usp=sharing |
+
+---
